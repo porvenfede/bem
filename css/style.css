@@ -1,0 +1,117 @@
+body{
+    background-color: chocolate;
+    font-size: 1rem;
+}
+.cabezera{
+    background-color: grey;
+    text-align: center;
+    font-family: fantasy;
+}
+.cabezera__titulo{
+    color: black;
+    font-size: 2rem;
+    font-family: cursive;
+}
+.cabezera__texto{
+    color: green;
+    padding-bottom: 10px;
+
+}
+
+main{
+    font-size: 1.5rem;
+}
+.principal{
+    background-color: darkgoldenrod;
+    text-align: center;
+}
+.principal__subtitulo{
+    color: crimson;
+
+}
+.principal__seccion{
+    font-size: 2rem;
+    font-family: cursive;
+    padding-top: 5px;
+    text-align: center;
+}
+.principal__paletaColores{
+    font-family: fantasy;
+    color: lightblue;
+    padding-top: 10px;
+}
+.principal__texto{
+    font-family: cursive;
+    color: orangered;
+    padding-top: 5px;
+
+}
+
+
+.negrita{
+    color: blue;
+}
+.principal__texto--rojo{
+    color: red;
+    text-align: center;
+    font-family: cursive;
+    padding-bottom: 10px;
+}
+
+
+.piePagina{
+    background-color: magenta;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+    color: darkred;
+    text-align: center;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+.informacion{
+    background-color: gray;
+}
+
+.informacion__subtitulo{
+    font-family: cursive;
+    text-align: center;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    color: red;
+}
+.informacion__subtitulo--blue{
+    color: blue;
+}
+.informacion__subtitulo--celeste{
+    color: lightblue;
+}
+.informacion__subtitulo--naranja{
+    color: orangered;
+}
+.lista{
+    text-align: center;
+    font-size: 1.5rem;
+    background-color: yellowgreen;
+}
+.lista__verde{
+    color: green;
+}
+.lista__red{
+    color: red;
+}
+.lista__morado{
+    color: blueviolet;
+}
+.parrafo{
+    text-align: center;
+    background-color: maroon;
+}
+.parrafo__naranja{
+    color: orangered;
+}
+.parrafo__black{
+    color: black;
+}
+.parrafo__verde{
+    color: green;
+}
